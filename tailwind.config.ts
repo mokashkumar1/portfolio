@@ -11,6 +11,14 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        paper: "rgb(var(--paper) / <alpha-value>)",
+        surface: "rgb(var(--surface) / <alpha-value>)",
+        ink: "rgb(var(--ink) / <alpha-value>)",
+        soft: "rgb(var(--soft) / <alpha-value>)",
+        line: "rgb(var(--line) / <alpha-value>)",
+        brand: "rgb(var(--brand) / <alpha-value>)",
+        "on-brand": "rgb(var(--on-brand) / <alpha-value>)",
+        gold: "rgb(var(--gold) / <alpha-value>)",
         background: "var(--background)",
         foreground: "var(--foreground)",
         primary: {
@@ -77,7 +85,7 @@ const config: Config = {
       fontFamily: {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
         heading: ["var(--font-heading)", "sans-serif"],
-        mono: ["monospace"],
+        mono: ["ui-monospace", "SFMono-Regular", "Consolas", "monospace"],
       },
       fontSize: {
         "display-lg": ["4.5rem", { lineHeight: "1.1", letterSpacing: "-0.02em" }],

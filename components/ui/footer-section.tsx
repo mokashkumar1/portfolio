@@ -71,7 +71,7 @@ export function Footer() {
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <a href={`https://${portfolioData.github}`} target="_blank" rel="noopener noreferrer">
+                    <a href={portfolioData.githubUrl} target="_blank" rel="noopener noreferrer">
                       <Button variant="outline" size="icon" className="rounded-full bg-zinc-900 border-zinc-800 hover:bg-zinc-800 text-white">
                         <Github className="h-4 w-4" />
                         <span className="sr-only">GitHub</span>
@@ -87,7 +87,7 @@ export function Footer() {
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <a href={`https://${portfolioData.linkedin}`} target="_blank" rel="noopener noreferrer">
+                    <a href={portfolioData.linkedinUrl} target="_blank" rel="noopener noreferrer">
                       <Button variant="outline" size="icon" className="rounded-full bg-zinc-900 border-zinc-800 hover:bg-zinc-800 text-white">
                         <Linkedin className="h-4 w-4" />
                         <span className="sr-only">LinkedIn</span>
@@ -103,7 +103,7 @@ export function Footer() {
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <a href={`https://${portfolioData.instagram}`} target="_blank" rel="noopener noreferrer">
+                    <a href={portfolioData.instagramUrl} target="_blank" rel="noopener noreferrer">
                       <Button variant="outline" size="icon" className="rounded-full bg-zinc-900 border-zinc-800 hover:bg-zinc-800 text-white">
                         <Instagram className="h-4 w-4" />
                         <span className="sr-only">Instagram</span>

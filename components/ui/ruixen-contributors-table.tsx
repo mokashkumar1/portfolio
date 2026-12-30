@@ -29,7 +29,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 import { portfolioData } from "@/data/portfolio";
 
@@ -90,32 +90,7 @@ function ContributorsTable() {
     );
   });
 
-  const [fetchedDates, setFetchedDates] = useState<Record<string, string>>({});
 
-  useEffect(() => {
-    filteredData.forEach(proj => {
-      if (proj.repo !== "Private Repo" && proj.repo.includes("github.com")) {
-        // Extract owner/repo from URL
-        let repoPath = proj.repo;
-        if (repoPath.startsWith("https://")) {
-          repoPath = repoPath.replace("https://github.com/", "");
-        } else {
-          repoPath = repoPath.replace("github.com/", "");
-        }
-
-        fetch(`https://api.github.com/repos/${repoPath}`)
-          .then(res => res.json())
-          .then(d => {
-            if (d.created_at) {
-              const date = new Date(d.created_at);
-              const formatted = date.toLocaleDateString("en-US", { month: "short", year: "numeric" });
-              setFetchedDates(prev => ({ ...prev, [proj.id]: formatted }));
-            }
-          })
-          .catch(err => console.error("Error fetching repo date:", err));
-      }
-    });
-  }, []);
 
   const toggleColumn = (col: string) => {
     setVisibleColumns((prev) =>
@@ -195,7 +170,7 @@ function ContributorsTable() {
                   </TableCell>
                 )}
                 {visibleColumns.includes("Tech") && <TableCell className="whitespace-nowrap">{project.tech}</TableCell>}
-                {visibleColumns.includes("Created At") && <TableCell className="whitespace-nowrap">{fetchedDates[project.id] || project.createdAt}</TableCell>}
+                {visibleColumns.includes("Created At") && <TableCell className="whitespace-nowrap">{project.createdAt}</TableCell>}
                 {visibleColumns.includes("Contributors") && (
                   <TableCell className="min-w-[120px]">
                     <div className="flex -space-x-2">

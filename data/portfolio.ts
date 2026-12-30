@@ -45,7 +45,7 @@ const award = {
 const projects: Project[] = [
   {
     slug: "smartcr",
-    createdAt: "2026",
+    createdAt: "2025",
     title: "SmartCR",
     role: "Full-stack developer",
     summary:
@@ -96,7 +96,7 @@ const projects: Project[] = [
   },
   {
     slug: "ai-resume-analyzer",
-    createdAt: "2026",
+    createdAt: "2024",
     title: "AI Resume Analyzer",
     summary:
       "Compares PDF or Word resumes with a job posting and shows matching skills, gaps, experience checks, and a fit verdict.",
@@ -115,7 +115,7 @@ const projects: Project[] = [
 const smallerProjects: Project[] = [
   {
     slug: "ai-desktop",
-    createdAt: "2026",
+    createdAt: "2024",
     title: "AI-Powered Interactive Portfolio",
     summary:
       "A desktop-style version of this site where you can ask about my skills and projects. Replies are grounded in structured profile data.",
@@ -128,7 +128,7 @@ const smallerProjects: Project[] = [
   },
   {
     slug: "snapstitch",
-    createdAt: "2026",
+    createdAt: "2024",
     title: "SnapStitch",
     summary:
       "A Windows tray utility that collects code screenshots and stitches them into one image, with global hotkeys and SHA‑256 deduplication.",
@@ -140,7 +140,7 @@ const smallerProjects: Project[] = [
   },
   {
     slug: "rickshaw-fare-predictor",
-    createdAt: "2025",
+    createdAt: "2024",
     title: "Rickshaw Fare Predictor",
     summary: "A regression model trained on local trip distances and routes, connected to a simple fare calculator.",
     highlights: [],

@@ -5,14 +5,14 @@
 @layer base {
   :root {
     color-scheme: light;
-    --paper: 245 248 247;
-    --surface: 255 255 255;
-    --ink: 16 32 34;
-    --soft: 70 90 92;
-    --line: 214 223 221;
-    --brand: 11 90 92;
+    --paper: 255 255 255;
+    --surface: 247 247 245;
+    --ink: 20 20 20;
+    --soft: 85 85 82;
+    --line: 222 222 218;
+    --brand: 20 20 20;
     --on-brand: 255 255 255;
-    --gold: 255 196 46;
+    --gold: 255 212 0;
 
     --background: 240 10% 3.9%;
     --foreground: 0 0% 98%;
@@ -46,13 +46,13 @@
 
   .dark {
     color-scheme: dark;
-    --paper: 11 20 22;
-    --surface: 18 30 33;
-    --ink: 232 240 238;
-    --soft: 160 180 179;
-    --line: 42 59 62;
-    --brand: 116 212 203;
-    --on-brand: 6 30 32;
+    --paper: 18 18 18;
+    --surface: 28 28 27;
+    --ink: 244 244 240;
+    --soft: 176 176 170;
+    --line: 58 58 55;
+    --brand: 255 212 0;
+    --on-brand: 20 20 20;
 
     --destructive-foreground: 210 40% 98%;
     --fashion-cream: 36 20% 85%;
@@ -84,7 +84,7 @@
   }
   ::selection {
     background: rgb(var(--gold));
-    color: #102022;
+    color: #141414;
   }
   :focus-visible {
     outline: 2px solid rgb(var(--brand));

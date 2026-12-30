@@ -76,7 +76,7 @@ export default async function ProjectPage({ params }: Props) {
           </div>
         </article>
         <Link href={`/projects/${next.slug}`} className="group flex items-center justify-between gap-4 border-t py-8">
-          <span><span className="block text-sm text-soft">Next case study</span><span className="mt-1 block font-heading text-2xl font-bold group-hover:text-brand">{next.title}</span></span>
+          <span><span className="block text-sm text-soft">Next case study</span><span className="mt-1 block font-heading text-2xl font-bold underline-offset-4 group-hover:underline">{next.title}</span></span>
           <ArrowRight aria-hidden="true" className="h-6 w-6 shrink-0 text-brand" />
         </Link>
       </main>

@@ -35,21 +35,21 @@ export function Projects() {
     <section id="projects" className="section shell">
       <h2 className="section-title">Selected work</h2>
 
-      <article className="mt-8 grid overflow-hidden rounded-2xl bg-[#0b4a4c] text-white lg:grid-cols-2">
+      <article className="mt-8 grid overflow-hidden rounded-2xl bg-gold text-[#141414] [&_:focus-visible]:outline-[#141414] lg:grid-cols-2">
         <div className="p-6 sm:p-10">
-          <p className="inline-flex items-center gap-2 rounded-md bg-gold px-3 py-1.5 text-sm font-bold text-[#102022]">
+          <p className="inline-flex items-center gap-2 rounded-md bg-[#141414] px-3 py-1.5 text-sm font-bold text-gold">
             <Trophy aria-hidden="true" className="h-4 w-4" /> {award.result}
           </p>
           <h3 className="mt-5 text-4xl font-bold tracking-tight sm:text-5xl">{award.title}</h3>
-          <p className="mt-2 text-sm text-white/75">{award.context}</p>
+          <p className="mt-2 text-sm text-[#141414]/80">{award.context}</p>
           <p className="mt-5 leading-7">{award.summary}</p>
-          <ul className="mt-5 list-disc space-y-2 pl-5 leading-6 text-white/90 marker:text-gold">
+          <ul className="mt-5 list-disc space-y-2 pl-5 leading-6 marker:text-[#141414]">
             {award.highlights.map((item) => <li key={item}>{item}</li>)}
           </ul>
-          <a className="mt-7 inline-flex min-h-11 items-center gap-2 rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-[#0b4a4c] transition-colors hover:bg-gold hover:text-[#102022]" href={award.demoUrl} target="_blank" rel="noopener noreferrer">
+          <a className="mt-7 inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#141414] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#141414]/80" href={award.demoUrl} target="_blank" rel="noopener noreferrer">
             Try ShifaAI <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
           </a>
-          <p className="mt-4 text-sm text-white/75">{award.note}</p>
+          <p className="mt-4 text-sm text-[#141414]/80">{award.note}</p>
         </div>
         <div className="relative min-h-60 overflow-hidden sm:min-h-96">
           <Image src={award.image.src} alt={award.image.alt} fill sizes="(max-width: 1024px) 100vw, 600px" className="object-cover object-left-top lg:!left-0 lg:!top-10 lg:!h-[calc(100%-2.5rem)] lg:rounded-tl-xl" />

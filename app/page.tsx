@@ -118,13 +118,13 @@ export default function Home() {
 
         <CreativeWork />
 
-        <section id="contact" className="bg-[#0b4a4c] text-white">
+        <section id="contact" className="bg-[#141414] text-white dark:border-t dark:bg-surface [&_:focus-visible]:outline-gold">
           <div className="shell py-16 sm:py-20">
             <h2 className="max-w-3xl text-3xl font-bold tracking-tight sm:text-5xl">Hiring an intern for software or AI/ML?</h2>
             <p className="mt-4 max-w-2xl text-lg leading-8 text-white/85">I’d like to hear about the team and the problem. Email is the quickest way to reach me.</p>
             <p className="mt-6 break-words font-heading text-xl font-semibold sm:text-2xl">{portfolioData.email}</p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-gold px-5 py-2.5 text-sm font-semibold text-[#102022] transition-colors hover:bg-white" href={`mailto:${portfolioData.email}`}><Mail aria-hidden="true" className="h-4 w-4" /> Email me</a>
+              <a className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-gold px-5 py-2.5 text-sm font-semibold text-[#141414] transition-colors hover:bg-white" href={`mailto:${portfolioData.email}`}><Mail aria-hidden="true" className="h-4 w-4" /> Email me</a>
               <CopyEmail email={portfolioData.email} />
             </div>
             <div className="mt-10 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-t border-white/20 pt-6 text-sm text-white/80">

@@ -36,7 +36,7 @@ export default function Home() {
             <article className="mt-8 grid gap-8 lg:grid-cols-[19rem_1fr] lg:gap-16">
               <div>
                 <p className="font-heading text-7xl font-bold tracking-tight text-brand sm:text-8xl">847×</p>
-                <p className="mt-3 leading-7 text-soft">Peak GPU speedup for Quick Sort on large inputs. Bubble Sort went the other way and ran substantially worse on the GPU.</p>
+                <p className="mt-3 leading-7 text-soft">Peak GPU speedup for Quick Sort, on 50,000 random elements. At 100,000 it was 10×. Bubble Sort went the other way and ran substantially worse on the GPU.</p>
               </div>
               <div>
                 <h3 className="text-2xl font-bold tracking-tight">Sorting algorithms: CPU vs. mid-range GPU</h3>

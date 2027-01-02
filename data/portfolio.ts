@@ -45,7 +45,7 @@ const award = {
 const projects: Project[] = [
   {
     slug: "smartcr",
-    createdAt: "2025",
+    createdAt: "Jun 2026",
     title: "SmartCR",
     role: "Full-stack developer",
     summary:
@@ -62,7 +62,7 @@ const projects: Project[] = [
   },
   {
     slug: "muet-cs-results-portal",
-    createdAt: "2025",
+    createdAt: "May 2026",
     title: "MUET Results Portal",
     role: "Founder and full-stack developer",
     summary:
@@ -82,7 +82,7 @@ const projects: Project[] = [
   },
   {
     slug: "ai-course-revision-assistant",
-    createdAt: "2026",
+    createdAt: "Oct 2026",
     title: "AI Course Revision Assistant",
     summary:
       "Ask a question in English, Hindi, or Roman Urdu and get an answer from 36 recorded lectures, linked to the lecture it came from.",
@@ -96,7 +96,7 @@ const projects: Project[] = [
   },
   {
     slug: "ai-resume-analyzer",
-    createdAt: "2024",
+    createdAt: "Aug 2026",
     title: "AI Resume Analyzer",
     summary:
       "Compares PDF or Word resumes with a job posting and shows matching skills, gaps, experience checks, and a fit verdict.",
@@ -115,7 +115,7 @@ const projects: Project[] = [
 const smallerProjects: Project[] = [
   {
     slug: "ai-desktop",
-    createdAt: "2024",
+    createdAt: "Aug 2026",
     title: "AI-Powered Interactive Portfolio",
     summary:
       "A desktop-style version of this site where you can ask about my skills and projects. Replies are grounded in structured profile data.",
@@ -128,7 +128,7 @@ const smallerProjects: Project[] = [
   },
   {
     slug: "snapstitch",
-    createdAt: "2024",
+    createdAt: "Aug 2026",
     title: "SnapStitch",
     summary:
       "A Windows tray utility that collects code screenshots and stitches them into one image, with global hotkeys and SHA‑256 deduplication.",
@@ -140,7 +140,7 @@ const smallerProjects: Project[] = [
   },
   {
     slug: "rickshaw-fare-predictor",
-    createdAt: "2024",
+    createdAt: "Dec 2025",
     title: "Rickshaw Fare Predictor",
     summary: "A regression model trained on local trip distances and routes, connected to a simple fare calculator.",
     highlights: [],

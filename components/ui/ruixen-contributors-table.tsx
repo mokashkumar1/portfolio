@@ -51,7 +51,6 @@ type TableProject = {
 };
 
 const data: TableProject[] = portfolioData.projects
-  .filter(proj => !proj.title.includes("ParhoSain"))
   .map((proj, idx) => ({
     id: String(idx + 1),
     title: proj.title,

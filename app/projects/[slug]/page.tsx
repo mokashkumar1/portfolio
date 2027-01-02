@@ -53,7 +53,7 @@ export default async function ProjectPage({ params }: Props) {
             <p className="mt-5 max-w-3xl text-lg leading-8 text-soft">{project.summary}</p>
             <dl className="mt-6 grid gap-4 sm:flex sm:flex-wrap sm:gap-x-10">
               {project.role && <div><dt className="text-sm text-soft">Role</dt><dd className="mt-1 font-semibold">{project.role}</dd></div>}
-              {project.createdAt && <div><dt className="text-sm text-soft">Year</dt><dd className="mt-1 font-semibold">{project.createdAt}</dd></div>}
+              {project.createdAt && <div><dt className="text-sm text-soft">Date</dt><dd className="mt-1 font-semibold">{project.createdAt}</dd></div>}
               <div><dt className="text-sm text-soft">Built with</dt><dd className="mt-1 font-semibold">{project.tech.join(", ")}</dd></div>
             </dl>
             <div className="mt-7 flex flex-wrap gap-3">
